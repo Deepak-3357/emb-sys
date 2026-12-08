@@ -1,0 +1,32 @@
+
+# Arduino generated build files
+**/build/
+
+# Keil generated output folders
+**/Objects/
+**/Listings/
+
+# Compiled intermediate files
+*.axf
+*.o
+*.d
+*.crf
+*.lnp
+*.sct
+*.map
+*.lst
+*.eep
+*.elf
+*.bin
+
+# Proteus backups and personal workspace
+*.pdsbak
+*.workspace
+
+# Keil personal settings
+*.uvgui.*
+*.uvopt
+
+# Operating system files
+Thumbs.db
+.DS_Store

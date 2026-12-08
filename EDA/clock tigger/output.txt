@@ -1,0 +1,12 @@
+[2026-12-02 11:25:04 UTC] g++ -o sim -lsystemc *.cpp  && echo "Compile done. Starting run..." && ./sim  
+Compile done. Starting run...
+
+        SystemC 2.3.3-Accellera --- May 23 2020 14:33:56
+        Copyright (c) 1996-2018 by all Contributors,
+        ALL RIGHTS RESERVED
+Time: 0 s - Clock Triggered
+Time: 1 ns - Clock Triggered
+Time: 2 ns - Clock Triggered
+Time: 3 ns - Clock Triggered
+Time: 4 ns - Clock Triggered
+Done
